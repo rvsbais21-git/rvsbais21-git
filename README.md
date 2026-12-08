@@ -15,9 +15,9 @@ Learning C/C++ · Exploring DSA · Interested in Game Development
 </div>---
 
 <h3 align="center">ABOUT ME</h3>- Learning programming fundamentals through C and C++.
-- Developing problem-solving skills with DSA.
-- Interested in game engines and game development.
-- Building projects as I learn.
+- Developing problem-solving skills with DSA.</br>
+- Interested in game engines and game development.</br>
+- Building projects as I learn.</br>
 
 <h3 align="center">TECHNOLOGIES</h3><div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,git,github,vscode" />
