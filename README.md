@@ -1,6 +1,8 @@
-<div align="center">RAJYAVARDHAN SINGH BAIS
+<div align="center">
+  
+<h1>RAJYAVARDHAN SINGH BAIS</h1>
 
-Computer Science Student · IIIT Bhopal
+###Computer Science Student · IIIT Bhopal
 
 Learning C/C++ · Exploring DSA · Interested in Game Development
 
