@@ -12,7 +12,7 @@ Learning C/C++ · Exploring DSA · Interested in Game Development
 <a href="https://leetcode.com/u/rvsbais/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
 <a href="https://codeforces.com/profile/rajyavardhan2008"><img src="https://img.shields.io/badge/CODEFORCES-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"></a>
 
-</div>---
+</div>
 
 <h3 align="center">ABOUT ME</h3>- Learning programming fundamentals through C and C++.
 - Developing problem-solving skills with DSA.</br>
@@ -21,7 +21,7 @@ Learning C/C++ · Exploring DSA · Interested in Game Development
 
 <h3 align="center">TECHNOLOGIES</h3><div align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,git,github,vscode" />
-</div>---
+</div>
 
 <h3 align="center">GITHUB ACTIVITY</h3><div align="center"><img src="https://streak-stats.demolab.com?user=rvsbais21-git&theme=tokyonight&hide_border=true&background=0D1117" width="80%"><br><br>
 
