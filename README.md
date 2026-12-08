@@ -2,9 +2,9 @@
   
 <h1>RAJYAVARDHAN SINGH BAIS</h1>
 
-###Computer Science Student · IIIT Bhopal
+<h3><b>Computer Science Student · IIIT Bhopal</b></h3>
 
-Learning C/C++ · Exploring DSA · Interested in Game Development
+<h4><b>Learning C/C++ · Exploring DSA · Interested in Game Development</h4></b>
 
 <br><a href="https://github.com/rvsbais21-git"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://discord.com/users/1507273211442761769"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
