@@ -27,6 +27,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=rvsbais21-git&label=PROFILE+VISITORS&color=5865F2&style=for-the-badge"><br><br>
 
-Consistency over intensity.
+<i>Consistency over intensity.</i>
 
 </div>
