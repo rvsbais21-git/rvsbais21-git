@@ -1,16 +1,15 @@
-## Hi there 👋
+**#Hola Amigos! 😊:**
+##I am Rajyavardhan Singh Bais and I have just started my programming journey. I have started learning basic syntax in C,C++ and soon wish to create projects too.
 
-<!--
-**rvsbais21-git/rvsbais21-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##I have interests in DSA and game development and soon aim to work on real games. I am still in learning phase so my main priority is completing easy questions first.
 
-Here are some ideas to get you started:
+### Languages: C,C++
+### Projects: (In progress)
+### Currently learning: Data Structures and Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###My links:
+* [Github](https://github.com/rvsbais21-git)
+* [Linkedin](https://www.linkedin.com/in/rajyavardhan-singh-bais-611576307/)
+* [Discord](https://discord.com/users/1507273211442761769)
+* [Leetcode](https://leetcode.com/u/rvsbais/)
+* [Codeforces](https://codeforces.com/profile/rajyavardhan2008)
